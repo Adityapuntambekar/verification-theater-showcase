@@ -1,0 +1,1 @@
+{"export_version":"1.0.0","seed":20261205,"generator_version":"1.1.0","timestamp":"2026-12-08T06:23:33.408918+00:00","git_commit":"3039c7acb38a8f9e5b643f280aa342c050840d24","reports":30,"items":180,"datasets":[{"id":"mock","label":"Offline mock checker","mock":true,"source":"pilot/checkers.mock.json","rows":420}],"replays":28,"synthetic":true}
